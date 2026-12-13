@@ -1,1 +1,8 @@
-folder for data
+# Data Files Information 
+
+The data for the preprocessing file can be found on [Kaggle](https://www.kaggle.com/datasets/grikomsn/amazon-cell-phones-reviews?select=20191226-reviews.csv):
+* items.csv
+* reviews.csv
+
+The data for the main recommender file is produced from the preprocessing file:
+* reviews_with_aspects.csv
