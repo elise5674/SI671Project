@@ -2,6 +2,7 @@
 
 A data mining project that mines Amazon cell phone reviews to produce feature-level ratings (camera, battery, price, performance, sound, build) and uses them to power a phone recommender where users set how much each feature matters to them.
 
+**Live Demo:** [Phone Recommender Demo](https://elise5674.github.io/SI671Project/)
 
 ## Motivation
 
@@ -20,7 +21,7 @@ Online stores usually show a single star rating per phone. That one number mixes
 8. Validates the results with a hand-labeled sample of aspect clauses compared against VADER, and with Jaccard overlap between top-5 lists for different preference profiles.
 
 ## Data
-* Source: Amazon Cell Phones Reviews on Kaggle
+* Source: [Amazon Cell Phones Reviews on Kaggle](https://www.kaggle.com/datasets/grikomsn/amazon-cell-phones-reviews?select=20191226-reviews.csv)
 * Files used: 20191226-items.csv (listing info) and 20191226-reviews.csv (individual reviews), joined on product ASIN
 * Size: about 68,000 reviews across ten brands (ASUS, Apple, Google, HUAWEI, Motorola, Nokia, OnePlus, Samsung, Sony, Xiaomi)
 * Time range: 2003-2019, with most reviews from 2013 onward
