@@ -16,9 +16,14 @@ Online stores usually show a single star rating per phone. That one number mixes
 3. Scores sentiment for each aspect clause with VADER and maps the compound score to a 1-5 scale.
 4. Compares aspect ratings to overall star ratings using Spearman's rank correlation and mean gaps, and plots mean aspect rating by overall star level.
 5. Builds phone profiles. Each phone gets a mean rating per aspect, shrunk toward the global mean so phones with few mentions are not over-ranked. Phones with too few reviews are dropped, and aspects are z-scored across phones.
-6. Analyzes trends over time with quarterly aspect ratings by brand, which motivates weighting recent reviews more heavily.
-7. Recommends phones. Users enter importance weights for each aspect, and phones are ranked by their weighted z-score. Cosine similarity is used to find phones with a similar profile. [Optional: K-means groups phones into profile types.]
-8. Validates the results with a hand-labeled sample of aspect clauses compared against VADER, and with Jaccard overlap between top-5 lists for different preference profiles.
+6. Analyzes trends over time with quarterly aspect ratings by brand, to determine of weighting recent reviews more heavily is relevant.
+7. Recommends phones. Users enter importance weights for each aspect, and phones are ranked by their weighted z-score. Cosine similarity is used to find phones with a similar profile.
+
+## Layout
+1. Data folder: datafiles.txt explains where to access all data files. Data csv files must be downloaded from the Kaggle source linked below. aspect_vs_overall.csv is an intermediate results file that outputs the significance of each phone aspect rating compared to the overall product rating. The csv file needed to run the recommender system notebook is output from running the preprocessing notebook file.
+2. FinalProjectPreprocessing.ipynb: Notebook where all data preprocessing is completed
+3. EliseHuhnRecommenderSystem.ipynb: Notebook where the time series plots and main recommender system implementation are produced
+4. index.html: Website for the interactive phone recommender demo (main deliverable) 
 
 ## Data
 * Source: [Amazon Cell Phones Reviews on Kaggle](https://www.kaggle.com/datasets/grikomsn/amazon-cell-phones-reviews?select=20191226-reviews.csv)
